@@ -1,4 +1,4 @@
-# PlaywrightTestBalankFactor
+# PlaywrightTestBlankFactor
 
 This project contains automated tests using **Playwright**, **NUnit**, **SpecFlow**, and **.NET**, following the Page Object Model (POM) and Behavior-Driven Development (BDD) practices.
 
