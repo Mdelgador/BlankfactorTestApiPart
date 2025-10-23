@@ -2,7 +2,7 @@
 
 This project contains automated tests using **Playwright**, **NUnit**, **SpecFlow**, and **.NET**, following the Page Object Model (POM) and Behavior-Driven Development (BDD) practices.
 
-## Table of Contents
+## Table of Contents 📋
 
 - [Prerequisites](#prerequisites)
 - [Installation](#installation)
@@ -10,13 +10,13 @@ This project contains automated tests using **Playwright**, **NUnit**, **SpecFlo
 - [Project Structure](#project-structure)
 - [Good Practices](#good-practices)
 
-## Prerequisites
+## Prerequisites ⚠️
 
 - [.NET SDK 7.0 or higher](https://dotnet.microsoft.com/download) is required
 - [Git](https://git-scm.com/downloads)
 - (Optional) [Visual Studio](https://visualstudio.microsoft.com/) or [VS Code](https://code.visualstudio.com/) for IDE support
 
-## Installation
+## Installation 🚀
 
 1. **Clone the repository:**
 
@@ -39,7 +39,7 @@ This project contains automated tests using **Playwright**, **NUnit**, **SpecFlo
 
     > If the above fails, install Playwright CLI globally with `npm i -g playwright` or use `dotnet tool install --global Microsoft.Playwright.CLI`
 
-## Running the Tests
+## Running the Tests 🧩
 
 - To execute all automated tests, run:
 
@@ -53,24 +53,30 @@ This project contains automated tests using **Playwright**, **NUnit**, **SpecFlo
     dotnet test --filter FullyQualifiedName~YourTestClassOrMethod
     ```
 
-## Project Structure
+## Project Structure 🏗️
 
-/Features # Gherkin .feature files (BDD scenarios)
-/StepDefinitions # C# step definitions for SpecFlow
-/Page # Page Object Model (POM) classes
-/Helpers # Utility and helper classes
-bin/ obj/ # Build output (ignored by Git)
-/.gitignore # Excludes binaries and temp files from repo
-PlaywrightTestBalankFactor.sln # Solution file
-PlaywrightTestBalankFactor.csproj # C# project file
+```
+└── 📁BlankfactorTestAPIpart
+    └── 📁Features
+        ├── BlankfactorAPIchallenge.feature
+        ├── BlankfactorAPIchallenge.feature.cs
+    └── 📁Helpers
+    └── 📁Page
+        ├── BlankfactorAPIchallengeApiClient.cs
+    └── 📁StepDefinitions
+        ├── BlankfactorAPIchallengeSteps.cs
+    ├── .gitignore
+    ├── BlankfactorTestAPIpart.csproj
+    └── README.md
+```
 
-
-## Good Practices
+## Good Practices 👌
 
 - The `.gitignore` excludes `bin/`, `obj/`, logs, and other non-source files.
 - Do **not** commit secrets, tokens, or environment-specific configs to the repo.
 - Restore dependencies before running the tests.
 - Keep dependencies up to date for Playwright, NUnit, and SpecFlow.
 
+-----------
 
-
+Made with ❤️ by Mdelgador
